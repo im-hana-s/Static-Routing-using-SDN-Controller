@@ -183,9 +183,13 @@ Screenshots included in `/screenshots`:
 * `flow_s2.png` → Flow rules in switch s2
 * `flow_s3.png` → Flow rules in switch s3
 * `failure.png` → Packet drop after deleting flows
-* `regression.png`
+* `regression.png` → Restart mininet and run pingall
 * `wireshark.png` → Wireshark output of OFPT FLOW MOD
-
+* `controller` → decides how packets should be forwarded
+* `exit_mininet.png` → Exit from mininet
+* `failure.png` → Packet drop after deleting flows
+* `dump_flow.png` → shows how the switch is forwarding packets
+* `mininet.png` → shows mininet activation
 
 ---
 
